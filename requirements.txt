@@ -1,0 +1,7 @@
+streamlit
+yfinance
+prophet
+pandas
+requests
+plotly
+numpy
